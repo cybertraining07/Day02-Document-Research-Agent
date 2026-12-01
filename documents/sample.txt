@@ -1,0 +1,13 @@
+﻿AI Agent Development
+
+An AI agent is a software system that uses artificial intelligence
+to perform tasks and make decisions.
+
+AI agents can use tools such as calculators, search engines,
+and document readers.
+
+Retrieval-Augmented Generation (RAG) allows an AI system
+to retrieve relevant information from documents before
+generating an answer.
+
+This project uses Python and the Qwen3 language model.
